@@ -1,0 +1,7 @@
+# makepkg / extra-x86_64-build output
+/src/
+/pkg/
+/*.tar.gz
+/*.pkg.tar.*
+/*.log
+/openvr-*
