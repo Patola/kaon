@@ -12,7 +12,7 @@
 
 pkgname=kaon-git
 _pkgname=kaon
-pkgver=0.4.0.r8.g529871c
+pkgver=0.5.0.r0.g6d592a0
 pkgrel=1
 _vdfver=1.1.1
 _openvrver=2.15.6
@@ -25,9 +25,9 @@ url="https://github.com/LorenDB/kaon"
 license=('GPL-3.0-only' 'MIT' 'BSD-3-Clause' 'OFL-1.1')
 # qt6-svg: the window icon and logo are SVG, loaded through Qt's SVG plugins.
 # unzip: Kaon unpacks every .zip mod with it (bsdtar or python3 otherwise).
-# which, gzip: Kaon runs them to find a system Wine and read itch.io receipts.
+# gzip: Kaon runs gunzip to read itch.io receipts.
 depends=('glibc' 'gzip' 'hicolor-icon-theme' 'libgcc' 'libstdc++' 'qt6-base'
-         'qt6-declarative' 'qt6-svg' 'unzip' 'which')
+         'qt6-declarative' 'qt6-svg' 'unzip')
 # openxr: the OpenXR headers for the WiVRn/Monado headset view. The loader
 # itself is opened at run time, only when that view is used.
 makedepends=('cmake' 'git' 'openxr')
@@ -89,7 +89,7 @@ sha256sums=('SKIP'
             'ae4c3876493a968d06d0dd6012f3158586fded8c4c38ec2a30a132e5b5d13f39'
             '9742a132b1a1287abd8157ef19ad8e022fe0899f6921a25b388ba2ae1e8656b3')
 
-# 0.4.0.r8.g529871c: 8 commits after release 0.4.0.
+# 0.5.0.r3.g1234abc: 3 commits after release 0.5.0.
 pkgver() {
   cd "$_pkgname"
   git describe --long --tags --abbrev=7 | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g'
